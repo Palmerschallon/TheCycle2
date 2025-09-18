@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="theme-minimal">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <title>Cycle Feed</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Visual layers -->
+  <canvas id="gpu"></canvas>   <!-- reserved for future GL/WebGPU -->
+  <canvas id="canvas"></canvas>
+  <div class="vignette"></div>
+
+  <!-- Minimal HUD -->
+  <div class="hud">
+    <div class="topbar">
+      <button id="modeToggle" class="pill" data-mode="strict" aria-label="Toggle strict/creative">
+        <span class="dot"></span><span id="modeLabel">strict</span>
+      </button>
+      <button id="menuBtn" class="btn" aria-label="Options">…</button>
+    </div>
+
+    <div class="poem-strip">
+      <div id="poem" class="poem">
+        <span class="token" data-type="count">Eight hundred</span> glowing agents
+        orbit <span class="token" data-type="tempo">calmly</span>, leaving
+        <span class="token" data-type="trail">long traces</span>.
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./cycle.js"></script>
+</body>
+</html>
